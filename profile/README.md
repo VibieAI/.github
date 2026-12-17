@@ -1,9 +1,9 @@
-# Vibie: the self-organizing AI agent
+# Vibie: the AI that organizes itself
 
-Vibie is a self-organizing AI agent for work and life. It brings your chats, files, apps, and browser tabs into one centralized place — aggregating, managing, and automating tools like Gmail, Calendar, Slack, and Notion as channels. Vibie learns your preferences, identifies your goals, recommends next steps, builds interactive apps, runs its own cloud computer, and asks before risky actions.
+Most AI tools leave the organizing to you: pick the chat, sort the folders, explain the context again. Vibie is a self-organizing AI agent that does it for you. Every message finds its chat, related chats and files gather into topics, and tasks you repeat become routines it offers to run. It connects your apps and the Chrome browser, recommends your next step, and asks before it acts.
 
 - Chats, topics, files and memory organize themselves
-- Works in connected apps and your open Chrome tabs
+- Works in connected apps and your Chrome browser
 - Runs its own cloud computer to build documents, spreadsheets and slides
 - Builds shareable interactive apps
 - Runs scheduled and triggered routines
